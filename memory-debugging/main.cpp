@@ -47,19 +47,11 @@ int main() {
 
   printList(list);
 
-  freeList(list);
-
   std::cout << list->value << '\n';
 
   freeList(list);
 
-  Node* leakNode = new Node;
-  leakNode->value = 99;
-  leakNode->next = nullptr;
-
-  std::cout << leakNode->value << '\n';
-
-  int* arr = new int[3];
+int* arr = new int[8];
   arr[0] = 1;
   arr[1] = 2;
   arr[2] = 3;
